@@ -22,11 +22,11 @@ learned.
 
 ## Project Roadmap
 
-| No. | Project | Status |
-|---|---|---|
-| 01 | AWS EC2 Instance Launch | Planned |
-| 02 | SSH PEM and PPK Configuration | Planned |
-| 03 | Linux Administration | Planned |
+| No. | Project 
+|---|---|
+| 01 | AWS EC2 Instance Launch | 
+| 02 | SSH PEM and PPK Configuration | 
+| 03 | Linux Administration |
 
 
 ## Repository Structure
