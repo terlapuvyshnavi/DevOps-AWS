@@ -1,1 +1,156 @@
+# Project 01 - Launching and Terminating an AWS EC2 Linux Instance
 
+## Project Overview
+
+This project demonstrates how to launch, configure, verify and terminate an Amazon Linux EC2 instance using the AWS Management Console.
+
+The project provides practical experience with the EC2 instance lifecycle and responsible cloud resource management.
+
+## Project Objective
+
+- Launch an Amazon Linux EC2 instance.
+- Understand basic instance configuration.
+- Verify instance state and status checks.
+- Terminate the instance.
+- Verify associated resource cleanup.
+
+## Technologies Used
+
+- Amazon Web Services (AWS)
+- Amazon EC2
+- Amazon Linux 2023
+- Amazon Machine Image (AMI)
+- Amazon Elastic Block Store (EBS)
+- AWS Security Groups
+- AWS Management Console
+
+## Instance Configuration
+
+| Configuration | Selected Value |
+|---|---|
+| Instance Name | Project-01-Linux-Server |
+| AWS Region | Asia Pacific (sydney) |
+| Operating System | Amazon Linux 2023 |
+| Architecture | x86_64 |
+| Instance Type | Enter actual selected type |
+| Storage | Enter actual selected storage |
+| Key Pair | Not required for this launch-only lab |
+
+
+## Architecture
+
+```text
+AWS Management Console
+          |
+          v
+    AWS EC2 Service
+          |
+          v
+  Amazon Linux 2023
+          |
+          v
+  Instance Verification
+          |
+          v
+ Instance Termination
+          |
+          v
+   Resource Cleanup
+```
+
+## Implementation Steps
+
+### Step 1: Access AWS Console
+
+Signed in to the AWS Management Console and opened the EC2 service.
+
+### Step 2: Configure Instance
+
+- Provided an instance name.
+- Selected Amazon Linux 2023 AMI.
+- Selected a suitable instance type.
+- Configured storage.
+- Disabled unnecessary inbound access.
+
+### Step 3: Launch Instance
+
+Launched the EC2 instance and monitored its state.
+
+### Step 4: Verify Instance
+
+Verified the following:
+
+- Instance state.
+- Instance type.
+- AMI.
+- Network configuration.
+- Status checks.
+
+### Step 5: Terminate Instance
+
+Selected the instance and used the Terminate (delete) instance option.
+
+### Step 6: Verify Cleanup
+
+Checked:
+
+- EC2 instance state.
+- Associated EBS volumes.
+- Elastic IP allocations.
+- Snapshots.
+- AWS billing information.
+
+## EC2 Instance Lifecycle
+
+```text
+Pending -> Running -> Shutting-down -> Terminated
+```
+
+## Expected Results
+
+- EC2 Linux instance successfully launched.
+- Instance reached running state.
+- Status checks passed.
+- Instance successfully terminated.
+- Remaining resources reviewed.
+
+
+## Security Practices
+
+- Avoided unnecessary inbound rules.
+- Did not expose SSH access.
+- Did not upload credentials or private keys.
+- Terminated temporary infrastructure.
+- Reviewed potentially billable resources.
+
+## Challenges and Troubleshooting
+
+Document actual errors encountered during the practical and how they were resolved.
+
+## Learning Outcomes
+
+After completing this project, I will be able to:
+
+- Understand the purpose of EC2.
+- Select an appropriate AMI and instance type.
+- Understand basic cloud networking configuration.
+- Manage the EC2 instance lifecycle.
+- Terminate temporary cloud infrastructure.
+- Verify resource cleanup.
+
+## Official Documentation
+
+- [Amazon EC2 Getting Started](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html)
+- [Terminate Amazon EC2 Instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/terminating-instances.html)
+
+## Project Status
+
+Planned
+
+Update this section with actual results after successfully completing the practical.
+
+## Author
+
+B.Tech CSE (AI & DS) Student
+
+Aspiring Cloud and DevOps Engineer
